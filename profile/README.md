@@ -1,4 +1,4 @@
-<img src="./assets/title.gif" width="100%" alt="Pale Prawn Studio · 苍白大虾工作室。一只白色像素虾在红色海底转圈。">
+<img src="./assets/title.gif" width="100%" alt="Pale Prawn Studio · 白虾工作室。一只白色像素虾在红色海底转圈。">
 
 <p align="center">
   <strong>独立游戏工作室</strong>　·　Independent game studio
